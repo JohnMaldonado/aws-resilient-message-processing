@@ -1,0 +1,18 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+*.tfplan
+terraform/lambda/*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Credentials — NEVER commit
+*.pem
+.env
